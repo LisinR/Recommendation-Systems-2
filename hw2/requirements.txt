@@ -1,0 +1,11 @@
+# Python 3.12; versions from the local notebook environment.
+numpy==2.3.5
+pandas==3.0.3
+matplotlib==3.10.8
+scikit-learn==1.8.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+catboost==1.2.10
+tqdm==4.67.3
+jupyterlab==4.5.5
+ipykernel==7.2.0
